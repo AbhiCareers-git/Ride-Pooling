@@ -1,0 +1,19 @@
+# grid SIDE SEED DESTINATION WALK_RADIUS MAX_RIDER_EXTRA MAX_DRIVER_EXTRA
+# Node IDs are row*SIDE+column, starting at zero. Time limits use the model units.
+grid 5 42 24 4 20 30
+# rider PICKUP_NODE; rider IDs are their order here, starting at zero.
+rider 16
+rider 22
+rider 1
+rider 5
+rider 20
+rider 6
+rider 0
+rider 3
+rider 21
+# driver ORIGIN_NODE HUB_NODE AVAILABLE_SEATS
+driver 11 16 3
+driver 14 1 2
+driver 4 5 2
+driver 19 20 2
+driver 3 3 1
